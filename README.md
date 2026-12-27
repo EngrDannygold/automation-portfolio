@@ -7,17 +7,19 @@ What happens when a delivery arrives at a full gate? What if a code change fixes
 | **[YardLedger](yardledger/)** | Can a marshal undo a booking after a second vehicle is refused? | React, TypeScript, Vitest |
 | **[ForgeMesh](forgemesh/)** | Can a reviewer distinguish a repair from a regression? | Python, FastAPI, PostgreSQL, optional Temporal |
 
+**[Download both working projects](https://github.com/EngrDannygold/automation-portfolio/raw/refs/heads/main/portfolio-source.zip)** · The folders below contain walkthroughs and selected source files. Each ZIP includes the complete project structure and dependencies are pinned in lockfiles.
+
 ## YardLedger · The fifth vehicle
 
 Three vehicles already occupy the materials gate. Accepting a fourth fills it. When the next marshal submits a fifth, the update must fail without losing the draft note or overwriting the undo history.
 
-[Follow the walkthrough](yardledger/README.md#try-a-full-gate) · [Read the interface test](yardledger/src/GateCapacityDemo.test.tsx) · [Inspect the gate rules](yardledger/src/domain/gateCapacity.ts)
+[Follow the walkthrough](yardledger/README.md#try-a-full-gate) · [Read the interface test](yardledger/GateCapacityDemo.test.tsx) · [Inspect the gate rules](yardledger/gateCapacity.ts)
 
 ## ForgeMesh · A fix with evidence
 
 The demo starts with a broken file and applies a candidate patch. Two checks establish whether the content changed as intended and whether the file remained readable. The evaluation report ties both outcomes to the Git revision and patch digest.
 
-[Run the demo](forgemesh/README.md#try-the-two-test-demo) · [Read the coordinator](forgemesh/src/forgemesh/application/coordinator.py) · [Inspect concurrent requests](forgemesh/tests/integration/persistence/test_idempotency_concurrency.py)
+[Run the demo](forgemesh/README.md#try-the-two-test-demo) · [Read the coordinator](forgemesh/coordinator.py) · [Inspect concurrent requests](forgemesh/test_idempotency_concurrency.py)
 
 ## Verification
 
